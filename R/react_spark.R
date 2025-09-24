@@ -1,4 +1,4 @@
-#' Color of points used in `react_sparkline`.
+#' Color of points used in `react_sparkline`
 #'
 #' @param all,first,last,min,max The colors of all, first, last, min, and max points.
 #'
@@ -19,7 +19,7 @@ highlight_points <- function(all = "transparent",
 
 #' Add a sparkline line chart a reactable table
 #'
-#' The `react_sparkline()` function utilizes the {dataui} package <https://github.com/timelyportfolio/dataui> to create an interactive sparkline line chart.
+#' The `react_sparkline()` function utilizes the \code{{dataui}} package <https://github.com/timelyportfolio/dataui> to create an interactive sparkline line chart.
 #'     The data provided must be in a list format.
 #'     The vertical height of the sparkline can be adjusted with `height`. By default, the height is matched to the height of a cell in a reactable table. However, when min/max/all labels are applied, the height is auto-increased to better show the labels. Further adjustment of the height may be needed to better see the patterns in the data.
 #'     The four-sided margin around the sparkline can be controlled with `margin()`. When labels are added to the sparklines, the margin will auto-adjust (in most instances) to be able to display those labels.
@@ -728,7 +728,7 @@ react_sparkline <- function(data,
 }
 
 
-#' Color of highlight used in `react_sparkbar`.
+#' Color of highlight used in `react_sparkbar`
 #'
 #' @param first,last,min,max The colors of first, last, min, and max bars
 #'
@@ -748,7 +748,7 @@ highlight_bars <- function(first = "transparent",
 
 #' Add a sparkline bar chart to a reactable table
 #'
-#' The `react_sparkbar()` function utilizes the {dataui} package <https://github.com/timelyportfolio/dataui> to create an interactive sparkline bar chart.
+#' The `react_sparkbar()` function utilizes the \code{{dataui}} package <https://github.com/timelyportfolio/dataui> to create an interactive sparkline bar chart.
 #'     The data provided must be in a list format.
 #'     The vertical height of the sparkbar can be adjusted with `height`. By default, the height is matched to the height of a cell in a reactable table. However, the height can be increased to better see the patterns in the data.
 #'     The four-sided margin around the sparkbar can be controlled with `margin()`. When labels are added to the sparkbars, the margin will auto-adjust (in most instances) to be able to display those labels.

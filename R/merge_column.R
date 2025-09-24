@@ -1,4 +1,4 @@
-#' Merge two columns together in a specified arrangement.
+#' Merge two columns together in a specified arrangement
 #'
 #' The `merge_column()` function can be used to merge and style values from two columns within a reactable table.
 #'     `merge_column()` works with both numeric and non-numeric columns.

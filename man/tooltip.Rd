@@ -2,7 +2,7 @@
 % Please edit documentation in R/table_elements.R
 \name{tooltip}
 \alias{tooltip}
-\title{Apply a tooltip to cells.}
+\title{Apply a tooltip to cells}
 \usage{
 tooltip(
   data,
@@ -101,7 +101,7 @@ Default is NULL.}
 a function that adds a tooltip cells in a reactable table.
 }
 \description{
-Apply a tooltip to cells.
+Apply a tooltip to cells
 }
 \examples{
 data <- iris[10:29, ]

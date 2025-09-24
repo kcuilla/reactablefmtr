@@ -2,7 +2,7 @@
 % Please edit documentation in R/table_elements.R
 \name{html}
 \alias{html}
-\title{Apply HTML attributes to title, subtitle, and source text.}
+\title{Apply HTML attributes to title, subtitle, and source text}
 \usage{
 html(text, ...)
 }

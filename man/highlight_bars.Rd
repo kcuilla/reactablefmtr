@@ -2,7 +2,7 @@
 % Please edit documentation in R/react_spark.R
 \name{highlight_bars}
 \alias{highlight_bars}
-\title{Color of highlight used in `react_sparkbar`.}
+\title{Color of highlight used in `react_sparkbar`}
 \usage{
 highlight_bars(
   first = "transparent",
@@ -18,5 +18,5 @@ highlight_bars(
 a function that provides colors for specific bars.
 }
 \description{
-Color of highlight used in `react_sparkbar`.
+Color of highlight used in `react_sparkbar`
 }
