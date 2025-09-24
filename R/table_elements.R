@@ -1,6 +1,6 @@
 #' Add a title above a reactable table
 #'
-#' Use `add_title()` to place a title above a {reactable} or {reactablefmtr} table.
+#' Use `add_title()` to place a title above a \code{{reactable}} or \code{{reactablefmtr}} table.
 #'      The title can be aligned to the left, right, or center with the align option.
 #'      The text properties of the title, such as the font size and font style can be customized.
 #'      The background color of the title can also be adjusted as well as the margin around the title.
@@ -143,7 +143,7 @@ add_title <- function(table = NULL,
 
 #' Add a subtitle above a reactable table
 #'
-#' Use `add_subtitle()` to place a subtitle above a {reactable} or {reactablefmtr} table.
+#' Use `add_subtitle()` to place a subtitle above a \code{{reactable}} or \code{{reactablefmtr}} table.
 #'      The same options that are present in `add_title()` and `add_source()` are also available in `add_subtitle()`.
 #'      The subtitle can be aligned to the left, right, or center with the align option.
 #'      The text properties of the subtitle, such as the font size and font style can be customized.
@@ -299,7 +299,7 @@ add_subtitle <- function(table = NULL,
 
 #' Add a source below a reactable table
 #'
-#' Use `add_source()` to place a source below a {reactable} or {reactablefmtr} table.
+#' Use `add_source()` to place a source below a \code{{reactable}} or \code{{reactablefmtr}} table.
 #'      The same options that are present in `add_title()` and `add_subtitle()` are also available in `add_source()`.
 #'      The source can be aligned to the left, right, or center with the align option.
 #'      The text properties of the source, such as the font size and font style can be customized.
@@ -449,7 +449,7 @@ add_source <- function(table = NULL,
 
 #' Add a legend to a reactable table
 #'
-#' Use `add_legend()` to place a legend below a {reactable} table.
+#' Use `add_legend()` to place a legend below a \code{{reactable}} table.
 #'      The legend can be used to display the color scale of a color palette used within the table.
 #'      Supply the name of the dataset used with `data` and the name of the column you would like to show a legend for with `col_name`.
 #'      By default, the colors within `colors` are the default color palette used in `color_tiles()` and `color_scales()`,
@@ -1002,16 +1002,16 @@ add_icon_legend <- function(table = NULL,
 
 #' Add custom styles to cells
 #'
-#' Use `cell_style()` to customize the appearance of certain cells in a {reactable} or {reactablefmtr} table.
+#' Use `cell_style()` to customize the appearance of certain cells in a \code{{reactable}} or \code{{reactablefmtr}} table.
 #'      Assign custom styles by either row number(s) or by values within a particular column.
 #'      The font color, font size, font style, and font weight can all be modified.
 #'      Borders can also be placed around cells and customized by style, width, and color.
 #'      By default, animation is applied to the cells that are styled, but can be turned off by setting to 'none'.
-#'      Some options within `cell_style()` will work with other {reactablefmtr} formatters (such as data_bars() and color_tiles()),
+#'      Some options within `cell_style()` will work with other \code{{reactablefmtr}} formatters (such as data_bars() and color_tiles()),
 #'      but it is not fully supported and should be used separately, not together.
 #'      `cell_style()` needs to be placed within the style argument of reactable::colDef.
 #'
-#' @param data A dataset to be displayed within a {reactable} table.
+#' @param data A dataset to be displayed within a \code{{reactable}} table.
 #'
 #' @param rows Numeric value representing the row number to apply the custom style.
 #'      Can provide a vector of rows if applying to more than one row.
@@ -1210,7 +1210,7 @@ cell_style <- function(data,
 }
 
 
-#' Apply HTML attributes to title, subtitle, and source text.
+#' Apply HTML attributes to title, subtitle, and source text
 #'
 #' Use `html()` to apply HTML attributes to text within `add_title()`, `add_subtitle()`, and `add_source()`.
 #'
@@ -1238,7 +1238,7 @@ html <- function(text, ...) {
 }
 
 
-#' Margin dimensions.
+#' Margin dimensions
 #'
 #' @param t,r,b,l The dimensions of the top, right, bottom, and left margins.
 #'
@@ -1252,7 +1252,7 @@ margin <- function(t = 0, r = 0, b = 0, l = 0) {
 }
 
 
-#' Apply a font from Google Fonts <https://fonts.google.com/> to the table.
+#' Apply a font from Google Fonts <https://fonts.google.com/> to the table
 #'
 #' @param table Null.
 #'
@@ -1327,7 +1327,7 @@ google_font <- function(table = NULL,
 }
 
 
-#' Apply a tooltip to cells.
+#' Apply a tooltip to cells
 #'
 #' @param data Name of dataset.
 #'     Note: only required if `secondary_columns` are provided.
@@ -1679,7 +1679,7 @@ tooltip <- function(data,
 
 
 #' Hide rows containing duplicate values on sort. Must be placed within reactable::colDef(style).
-#' Credit to Greg Lin, creator of {reactable} for writing the JS function.
+#' Credit to Greg Lin, creator of \code{{reactable}} for writing the JS function
 #'
 #' @param col_name Name of the column.
 #'
@@ -1725,7 +1725,7 @@ group_merge_sort = function(col_name = NULL) {
 
 
 #' Add a styled border beneath rows of specified groups on sort. Must be placed within reactable::rowStyle().
-#' Credit to Greg Lin, creator of {reactable} for writing the JS function.
+#' Credit to Greg Lin, creator of \code{{reactable}} for writing the JS function
 #'
 #' @param columns Name of the column(s).
 #'      Can provide up to four column names.
