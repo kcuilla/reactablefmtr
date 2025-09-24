@@ -2,7 +2,7 @@
 % Please edit documentation in R/table_elements.R
 \name{google_font}
 \alias{google_font}
-\title{Apply a font from Google Fonts <https://fonts.google.com/> to the table.}
+\title{Apply a font from Google Fonts <https://fonts.google.com/> to the table}
 \usage{
 google_font(
   table = NULL,
@@ -31,7 +31,7 @@ Default is "normal".}
 a function that applies a font to a reactable table.
 }
 \description{
-Apply a font from Google Fonts <https://fonts.google.com/> to the table.
+Apply a font from Google Fonts <https://fonts.google.com/> to the table
 }
 \examples{
 \dontrun{

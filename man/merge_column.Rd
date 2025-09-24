@@ -2,7 +2,7 @@
 % Please edit documentation in R/merge_column.R
 \name{merge_column}
 \alias{merge_column}
-\title{Merge two columns together in a specified arrangement.}
+\title{Merge two columns together in a specified arrangement}
 \usage{
 merge_column(
   data,

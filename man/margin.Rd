@@ -2,7 +2,7 @@
 % Please edit documentation in R/table_elements.R
 \name{margin}
 \alias{margin}
-\title{Margin dimensions.}
+\title{Margin dimensions}
 \usage{
 margin(t = 0, r = 0, b = 0, l = 0)
 }
@@ -13,5 +13,5 @@ margin(t = 0, r = 0, b = 0, l = 0)
 a function that provides margin dimensions.
 }
 \description{
-Margin dimensions.
+Margin dimensions
 }

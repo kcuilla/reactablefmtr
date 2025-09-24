@@ -2,7 +2,7 @@
 % Please edit documentation in R/react_spark.R
 \name{highlight_points}
 \alias{highlight_points}
-\title{Color of points used in `react_sparkline`.}
+\title{Color of points used in `react_sparkline`}
 \usage{
 highlight_points(
   all = "transparent",
@@ -19,5 +19,5 @@ highlight_points(
 a function that provides colors for specific points.
 }
 \description{
-Color of points used in `react_sparkline`.
+Color of points used in `react_sparkline`
 }

@@ -116,7 +116,7 @@ a function that builds a bubble grid chart
     to a column of values.
 }
 \description{
-The `bubble_grid()` function creates a customizable bubble grid chart within a reactable table.
+The `bubble_grid()` function creates a customizable bubble grid chart within a \code{{reactable}} table.
     The size of the bubbles are in relation to the values within each column - the bigger the value, the bigger the size of the bubble.
     There are two shapes available for the bubble grid: circles and squares, which can be specified with `shape`.
     The colors can be provided within a vector in `colors` or via another column in the dataset by referencing the column by name with `color_ref`.
@@ -132,8 +132,8 @@ The `bubble_grid()` function creates a customizable bubble grid chart within a r
     B) leaving `brighten_text` as TRUE and setting `brighten_text_color` to a darker color other than the default white color.
     If the user wants to assign colors row-wise instead of column-wise, set `span` equal to TRUE to apply across all columns.
     Or can provide the names of the columns by either column name or column position number to apply to only a subset of the columns.
-    The format of the numbers within the bubbles can be changed by defining the format from a package such as the {scales} package within `number_fmt`.
-    `bubble_grid()` needs to placed within the cell argument in reactable::colDef.
+    The format of the numbers within the bubbles can be changed by defining the format from a package such as the \code{{scales}} package within `number_fmt`.
+    `bubble_grid()` needs to placed within the cell argument in \link[reactable:colDef]{reactable::colDef}.
 }
 \examples{
 data <- iris[10:29, ]
